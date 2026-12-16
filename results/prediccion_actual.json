@@ -3,7 +3,7 @@
   "precio_actual": 101.36,
   "modelo": "RNN (32 unidades, dropout 0.2, 12 épocas, media de 3 semillas)",
   "fecha_entrenamiento": "2026-12-01T23:29:29+00:00",
-  "fecha_generacion": "2026-12-16T02:34:25+00:00",
+  "fecha_generacion": "2026-12-16T17:31:24+00:00",
   "nivel_intervalo": 0.8,
   "horizontes": [
     {
@@ -36,7 +36,7 @@
       "fecha_objetivo_aprox": "2027-03-05",
       "log_rentabilidad_prevista": -0.12847414531585769,
       "precio_previsto": 89.13966333477761,
-      "variacion_pct": -12.056370032776629,
+      "variacion_pct": -12.05637003277663,
       "intervalo_80": [
         69.1789991054491,
         119.73754801625581
@@ -63,7 +63,7 @@
       "variacion_pct": -21.13859206370774,
       "intervalo_80": [
         61.34280300220094,
-        130.72250775402298
+        130.722507754023
       ],
       "precio_previsto_por_semilla": [
         108.65604595064423,
@@ -74,7 +74,7 @@
         "precio_previsto": 101.36,
         "intervalo_80": [
           66.33497961360351,
-          191.0747988563096
+          191.07479885630963
         ]
       }
     }
