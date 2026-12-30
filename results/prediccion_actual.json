@@ -3,7 +3,7 @@
   "precio_actual": 93.05,
   "modelo": "RNN (32 unidades, dropout 0.2, 12 épocas, media de 3 semillas)",
   "fecha_entrenamiento": "2026-12-01T23:29:29+00:00",
-  "fecha_generacion": "2026-12-29T15:21:54+00:00",
+  "fecha_generacion": "2026-12-30T14:39:40+00:00",
   "nivel_intervalo": 0.8,
   "horizontes": [
     {
