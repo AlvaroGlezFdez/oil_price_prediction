@@ -2,25 +2,25 @@
   "fecha_datos": "2026-12-29",
   "precio_actual": 88.09,
   "modelo": "RNN (32 unidades, dropout 0.2, 12 épocas, media de 3 semillas)",
-  "fecha_entrenamiento": "2026-12-01T23:29:29+00:00",
-  "fecha_generacion": "2026-12-31T14:50:23+00:00",
+  "fecha_entrenamiento": "2027-01-01T13:26:14+00:00",
+  "fecha_generacion": "2027-01-01T13:26:14+00:00",
   "nivel_intervalo": 0.8,
   "horizontes": [
     {
       "h": 5,
       "etiqueta": "corto plazo (5 días hábiles, ~1 semana)",
       "fecha_objetivo_aprox": "2027-01-05",
-      "log_rentabilidad_prevista": -0.005644387244952448,
-      "precio_previsto": 87.59418652556482,
-      "variacion_pct": -0.5628487619879421,
+      "log_rentabilidad_prevista": -0.007226702996723626,
+      "precio_previsto": 87.4556944624438,
+      "variacion_pct": -0.7200653167853281,
       "intervalo_80": [
-        82.58981489998628,
-        93.0536259507687
+        82.4592350714386,
+        92.90650216150841
       ],
       "precio_previsto_por_semilla": [
-        88.02565851139286,
-        87.09055635311883,
-        87.66888915087867
+        88.12626049851323,
+        87.16208294934762,
+        87.08258976829148
       ],
       "ingenuo": {
         "precio_previsto": 88.09,
@@ -34,17 +34,17 @@
       "h": 63,
       "etiqueta": "medio plazo (63 días hábiles, ~3 meses)",
       "fecha_objetivo_aprox": "2027-03-26",
-      "log_rentabilidad_prevista": 0.07014528996308408,
-      "precio_previsto": 94.49097327943862,
-      "variacion_pct": 7.266401724870709,
+      "log_rentabilidad_prevista": 0.04842006189675518,
+      "precio_previsto": 92.46027390930755,
+      "variacion_pct": 4.961146451705695,
       "intervalo_80": [
-        73.3320130615861,
-        126.92573683678422
+        71.75603953135038,
+        124.19798406948401
       ],
       "precio_previsto_por_semilla": [
-        105.05527315279159,
-        88.86446355150079,
-        90.37014668724814
+        100.69446236787739,
+        90.43805753010177,
+        86.79779924639915
       ],
       "ingenuo": {
         "precio_previsto": 88.09,
@@ -58,17 +58,17 @@
       "h": 252,
       "etiqueta": "largo plazo (252 días hábiles, ~1 año)",
       "fecha_objetivo_aprox": "2027-12-16",
-      "log_rentabilidad_prevista": 0.19148911761319046,
-      "precio_previsto": 106.68154019519915,
-      "variacion_pct": 21.10516539357378,
+      "log_rentabilidad_prevista": 0.14415204449814017,
+      "precio_previsto": 101.74921035154811,
+      "variacion_pct": 15.505971564931462,
       "intervalo_80": [
-        81.86942979478138,
-        174.46508224904176
+        78.08426667170843,
+        166.3988382645862
       ],
       "precio_previsto_por_semilla": [
-        139.5736278402406,
-        90.9707317415964,
-        95.62309061016327
+        126.60989798560043,
+        95.80717040238777,
+        86.84153067746942
       ],
       "ingenuo": {
         "precio_previsto": 88.09,

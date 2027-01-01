@@ -31,14 +31,14 @@
   ],
   "ventana": 60,
   "train_inicio": "2001-07-12",
-  "train_fin": "2026-11-17",
-  "n_train": 6201,
+  "train_fin": "2026-12-18",
+  "n_train": 6224,
   "n_etiquetas_por_horizonte": {
-    "y_5": 6201,
-    "y_63": 6143,
-    "y_252": 5954
+    "y_5": 6224,
+    "y_63": 6166,
+    "y_252": 5977
   },
-  "fecha_datos": "2026-11-24",
-  "fecha_entrenamiento": "2026-12-01T23:29:29+00:00",
-  "segundos_entrenamiento": 12.490209026000016
+  "fecha_datos": "2026-12-29",
+  "fecha_entrenamiento": "2027-01-01T13:26:14+00:00",
+  "segundos_entrenamiento": 12.293372269000002
 }
